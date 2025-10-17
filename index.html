@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe: Fundamentos del Teleproceso</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .nombre {
+            text-align: left;
+            font-weight: bold;
+        }
+        .materia, .unidad-titulo {
+            text-align: center;
+            font-weight: bold;
+            flex-grow: 1;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 20px;
+            font-weight: bold; /* Títulos en negrita */
+        }
+        h2 {
+            font-size: 1.5em;
+            margin-top: 25px;
+            font-weight: bold; /* Subtítulos en negrita */
+            border-bottom: 2px solid #ccc; /* Separador visual para temas principales */
+            padding-bottom: 5px;
+        }
+        h3 {
+             font-size: 1.2em;
+             margin-top: 20px;
+             font-weight: bold; /* Subtítulos en negrita */
+             color: #555;
+        }
+        .indice {
+            border: 1px solid #0066cc;
+            padding: 15px;
+            margin-bottom: 30px;
+            background-color: #e6f0ff; /* Fondo sutil para el índice */
+            border-radius: 5px;
+        }
+        .indice ul {
+            list-style: none;
+            padding: 0;
+            margin-left: 15px;
+        }
+        .indice li {
+            margin-bottom: 5px;
+        }
+        .indice ul ul {
+            list-style: disc; /* Vuelvo a usar discos para subniveles */
+            margin-left: 20px;
+        }
+        .indice a {
+            text-decoration: none;
+            color: #0066cc;
+        }
+        .indice a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding-top: 50px;
+            margin-top: -50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nombre">Edaurdo Gonzalez CI 30874505</div>
+        <div class="materia">TELEPROCESO</div>
+        <div></div>
+    </header>
+
+    <h1 class="unidad-titulo">UNIDAD I: FUNDAMENTOS DEL TELEPROCESO</h1>
+
+    <div class="indice">
+        <h2>Índice </h2>
+        <ul>
+            <li><a href="#intro">1. Introducción y Conceptos Básicos</a></li>
+            <li><a href="#componentes">2. Componentes de un Sistema de Teleproceso</a>
+                <ul>
+                    <li><a href="#modelo-basico">2.1. Modelo Básico de Comunicación</a></li>
+                    <li><a href="#hardware">2.2. Componentes de Hardware</a></li>
+                </ul>
+            </li>
+            <li><a href="#transmision">3. Medios y Métodos de Transmisión de Datos</a>
+                 <ul>
+                    <li><a href="#medios-guiados">3.1. Medios de Transmisión Guiados</a></li>
+                    <li><a href="#medios-no-guiados">3.2. Medios de Transmisión No Guiados</a></li>
+                    <li><a href="#modulacion">3.3. Modulación y Señales (Analógicas/Digitales)</a></li>
+                </ul>
+            </li>
+            <li><a href="#topologias">4. Topologías y Arquitecturas de Red</a>
+                <ul>
+                    <li><a href="#topologia-fisica">4.1. Tipos de Topología Física (Bus, Estrella, Anillo)</a></li>
+                    <li><a href="#arquitectura-osi">4.2. Modelo de Referencia OSI (Capas 1 a 3)</a></li>
+                </ul>
+            </li>
+            <li><a href="#protocolos">5. Protocolos Fundamentales</a></li>
+        </ul>
+    </div>
+
+    <section id="intro">
+        <h2>1. Introducción y Conceptos Básicos</h2>
+        <p>El **Teleproceso** (del griego *tele*, "a distancia", y *proceso*, "ejecución sistemática de instrucciones") se define como la ejecución remota de aplicaciones o el procesamiento de datos a través de una **red de comunicación**. Este campo une la informática y las telecomunicaciones, permitiendo el intercambio de información y la utilización de recursos compartidos a grandes distancias.</p>
+    </section>
+
+    <hr>
+
+    <section id="componentes">
+        <h2>2. Componentes de un Sistema de Teleproceso</h2>
+        <p>Un sistema de teleproceso requiere una serie de elementos interconectados para que la comunicación y el procesamiento remoto sean posibles.</p>
+
+        <h3 id="modelo-basico">2.1. Modelo Básico de Comunicación</h3>
+        <p>Los cinco elementos esenciales de todo sistema de comunicación de datos (y, por ende, de teleproceso) son:</p>
+        <ul>
+            <li>**Fuente (Emisor):** Genera la información o los datos que se van a transmitir (ej: un teclado, un sensor).</li>
+            <li>**Transmisor:** Convierte los datos generados por la fuente en una señal transmisible (ej: un Módem, un Transductor).</li>
+            <li>**Sistema de Transmisión (Canal):** El medio físico o inalámbrico por donde viaja la señal (ej: cable de fibra óptica, ondas de radio).</li>
+            <li>**Receptor:** Toma la señal del canal y la convierte de nuevo en datos utilizables (ej: otro Módem o un Decodificador).</li>
+            <li>**Destino:** La entidad o dispositivo que recibe e interpreta el mensaje final (ej: un servidor central, una computadora).</li>
+        </ul>
+
+        <h3 id="hardware">2.2. Componentes de Hardware</h3>
+        <p>Además de los elementos básicos, un sistema de teleproceso moderno incluye:</p>
+        <ul>
+            <li>**Terminales o Clientes:** Dispositivos finales utilizados por el usuario (PCs, teléfonos, terminales punto de venta).</li>
+            <li>**Concentradores y Multiplexores:** Equipos que combinan señales de múltiples terminales para su transmisión eficiente a través de una línea única.</li>
+            <li>**Módems/Enrutadores:** Elementos clave para la conversión de señales y la gestión del tráfico entre redes.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="transmision">
+        <h2>3. Medios y Métodos de Transmisión de Datos</h2>
+        <p>La **transmisión de datos** se refiere al movimiento de información binaria (bits) de un punto a otro. El rendimiento se mide principalmente por el **ancho de banda** (capacidad de datos) y la **latencia** (tiempo de retardo).</p>
+
+        <h3 id="medios-guiados">3.1. Medios de Transmisión Guiados</h3>
+        <p>Son aquellos en los que la señal viaja confinada a un medio físico sólido.</p>
+        <ul>
+            <li>**Par Trenzado (UTP/STP):** Económico y común en redes LAN. Los hilos se trenzan para reducir la interferencia electromagnética.</li>
+            <li>**Cable Coaxial:** Mayor ancho de banda que el par trenzado, históricamente usado en redes y televisión por cable.</li>
+            <li>**Fibra Óptica:** Transmite pulsos de luz. Ofrece el mayor ancho de banda y la menor atenuación, ideal para grandes distancias y troncales.</li>
+        </ul>
+
+        <h3 id="medios-no-guiados">3.2. Medios de Transmisión No Guiados</h3>
+        <p>La transmisión se realiza a través de ondas electromagnéticas sin un conductor físico.</p>
+        <ul>
+            <li>**Ondas de Radio y Microondas:** Usadas en comunicaciones celulares, Wi-Fi y enlaces satelitales.</li>
+            <li>**Infrarrojos:** Limitados a corta distancia y línea de visión (ej: mandos a distancia).</li>
+        </ul>
+
+        <h3 id="modulacion">3.3. Modulación y Señales (Analógicas/Digitales)</h3>
+        <p>Los datos digitales deben convertirse a una señal compatible con el medio. El transmisor realiza la **modulación** (conversión de digital a analógico) y el receptor la **demodulación** (conversión de analógico a digital).</p>
+        <ul>
+            <li>**Señales Analógicas:** Varían de forma continua en el tiempo (ondas de sonido, radio).</li>
+            <li>**Señales Digitales:** Toman valores discretos (0 y 1, pulsos binarios).</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="topologias">
+        <h2>4. Topologías y Arquitecturas de Red</h2>
+        <p>La **topología de red** es la forma en que los nodos y los enlaces están interconectados. Determina la eficiencia, fiabilidad y costo de la red.</p>
+
+        <h3 id="topologia-fisica">4.1. Tipos de Topología Física (Bus, Estrella, Anillo)</h3>
+        <ul>
+            <li>**Topología de Estrella:** Todos los nodos se conectan a un punto central (hub o switch). Es la más común hoy en día. Si un nodo falla, el resto sigue funcionando.</li>
+            <li>**Topología de Anillo:** Los nodos se conectan secuencialmente, formando un círculo. Los datos viajan en una o dos direcciones. Si el anillo se rompe (en un solo anillo), toda la red cae.</li>
+            <li>**Topología de Bus:** Los nodos se conectan a un cable central (bus). Es simple, pero si el cable central falla, toda la red se interrumpe.</li>
+            <li>**Topología de Malla:** Cada dispositivo está conectado a todos los demás, ofreciendo máxima redundancia pero siendo costosa de implementar.</li>
+        </ul>
+
+        <h3 id="arquitectura-osi">4.2. Modelo de Referencia OSI (Capas 1 a 3)</h3>
+        <p>El teleproceso se apoya en el modelo OSI, especialmente en las capas bajas, que definen cómo se transmite la información.</p>
+        <ol>
+            <li>**Capa Física:** Define las características eléctricas, mecánicas y los medios de transmisión (Hardware, cables, voltajes).</li>
+            <li>**Capa de Enlace de Datos:** Gestiona la transferencia de datos sin errores a través del enlace físico (Control de Acceso al Medio - MAC).</li>
+            <li>**Capa de Red:** Se encarga del enrutamiento o encaminamiento de paquetes a través de la red (Direccionamiento IP).</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section id="protocolos">
+        <h2>5. Protocolos Fundamentales</h2>
+        <p>Los protocolos son conjuntos de reglas que rigen la comunicación de datos. Permiten que sistemas heterogéneos puedan interactuar. En el teleproceso son esenciales:</p>
+        <ul>
+            <li>**TCP/IP:** El estándar de facto de Internet. **TCP** (Control de Transmisión) garantiza que los datos lleguen correctamente, y **IP** (Protocolo de Internet) se encarga de la dirección y el enrutamiento.</li>
+            <li>**Ethernet:** Protocolo de red local (LAN) más extendido, usado principalmente en las capas Física y de Enlace de Datos.</li>
+            <li>**ATM (Modo de Transferencia Asíncrona) y Frame Relay:** Antiguos protocolos de conmutación de paquetes utilizados para redes de área extensa (WAN) de alta velocidad.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p style="text-align: center; margin-top: 50px; font-size: 0.8em; color: #777;">Fin del Informe | Este documento es una estructura modelo para el tema de Fundamentos del Teleproceso.</p>
+    </footer>
+
+</body>
+</html>
